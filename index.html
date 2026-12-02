@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Денис — создание современных сайтов и цифровых решений для бизнеса.">
+  <meta name="theme-color" content="#080b12">
+  <title>Денис — Digital Designer & Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080b12;--surface:#101622;--surface2:#141d2b;--text:#f4f7fc;--muted:#9aa8bb;--blue:#77a9ff;--line:rgba(175,198,235,.14);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 75% 4%,rgba(44,100,190,.19),transparent 34%),radial-gradient(ellipse at 8% 44%,rgba(28,66,125,.12),transparent 30%)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,11,18,.82);backdrop-filter:blur(18px)}
+    .logo{font:800 21px Manrope,sans-serif;letter-spacing:-.06em}.logo i{color:var(--blue);font-style:normal}
+    .navlinks{display:flex;gap:30px;color:var(--muted);font-size:13px}.navlinks a:hover{color:white}
+    .navcta{padding:10px 16px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px;padding:90px 0 105px}
+    .kicker{display:inline-flex;align-items:center;gap:10px;color:#a8c7ff;font-size:12px;letter-spacing:.17em;text-transform:uppercase;font-weight:700}
+    .dot{width:7px;height:7px;background:#78b5ff;border-radius:50%;box-shadow:0 0 16px #78b5ff}
+    h1,h2,h3,p{margin-top:0}h1{font:800 clamp(48px,7vw,84px)/1.02 Manrope,sans-serif;letter-spacing:-.075em;margin:23px 0}
+    h1 span{background:linear-gradient(100deg,#f6f8ff 10%,#83b5ff 75%);background-clip:text;-webkit-background-clip:text;color:transparent}
+    .lead{max-width:570px;color:var(--muted);font-size:18px;line-height:1.8}
+    .btnrow{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:12px;background:#79aaff;color:#07101f;font-weight:800;font-size:14px;transition:.25s;box-shadow:0 10px 35px #4e8fff25}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 14px 40px #4e8fff45}.btn.ghost{background:rgba(255,255,255,.035);border:1px solid var(--line);color:var(--text);box-shadow:none}
+    .visual{position:relative;min-height:430px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,#17263e,#0d1420 65%);overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 100px #0007}
+    .visual:before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;border:1px solid #82b4ff38;box-shadow:0 0 0 35px #82b4ff08,0 0 0 75px #82b4ff05}
+    .visual:after{content:"";position:absolute;inset:18px;border:1px solid #ffffff0a;border-radius:22px}
+    .initial{font:800 150px Manrope,sans-serif;letter-spacing:-.13em;color:#e5efff;text-shadow:0 0 70px #70a9ff66;z-index:1}
+    .float{position:absolute;z-index:2;padding:12px 15px;border:1px solid var(--line);background:#101a2be8;backdrop-filter:blur(10px);border-radius:13px;font-size:12px;color:#dce8ff}
+    .float.one{top:48px;left:28px}.float.two{right:25px;bottom:55px}
+    section{padding:92px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}
+    .eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:700;margin-bottom:12px}
+    h2{font:800 clamp(32px,4vw,48px)/1.12 Manrope,sans-serif;letter-spacing:-.06em;margin-bottom:0}
+    .sectionnote{color:var(--muted);max-width:420px;font-size:14px;margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service,.project,.aboutbox{background:linear-gradient(145deg,#121b2a,#0d131e);border:1px solid var(--line);border-radius:20px}
+    .service{padding:27px;min-height:220px;transition:.25s}.service:hover,.project:hover{transform:translateY(-5px);border-color:#6e9fe855}
+    .num{color:#7eafff;font:700 12px Manrope;letter-spacing:.1em}.service h3{font:700 19px Manrope;margin:28px 0 10px}.service p,.project p{color:var(--muted);font-size:14px;margin:0}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{overflow:hidden;transition:.25s}
+    .projectart{height:235px;position:relative;display:grid;place-items:center;overflow:hidden}
+    .coffee{background:radial-gradient(circle at 50% 40%,#9a6546 0,#3b2924 26%,#17191e 70%)}
+    .barber{background:radial-gradient(circle at 50% 45%,#68798c 0,#263544 35%,#101722 75%)}
+    .mockwindow{width:76%;height:72%;border:1px solid #ffffff40;border-radius:10px;background:#0d1219e8;box-shadow:0 20px 50px #0008;padding:12px;transform:rotate(-4deg)}
+    .mocktop{height:7px;width:42%;border-radius:9px;background:#ffffff77;margin-bottom:17px}
+    .mocktitle{font:800 clamp(16px,2.4vw,28px) Manrope;line-height:1.1;max-width:210px}
+    .mockline{height:5px;width:65%;background:#ffffff55;border-radius:5px;margin-top:12px}
+    .mockbutton{width:65px;height:18px;border-radius:5px;background:#b67c55;margin-top:18px}
+    .barber .mockbutton{background:#89a7c7}
+    .projectinfo{padding:22px 24px 25px}.projectmeta{display:flex;justify-content:space-between;gap:10px;color:#8fb7ff;font-size:11px;text-transform:uppercase;letter-spacing:.12em;margin-bottom:9px}.project h3{font:700 21px Manrope;margin:0 0 7px}
+    .disclaimer{font-size:12px;color:#78879c;margin-top:18px}
+    .aboutgrid{display:grid;grid-template-columns:.75fr 1.25fr;gap:18px}.aboutbox{padding:30px}.aboutbox p{color:var(--muted);margin:0}.aboutmark{font:800 62px Manrope;color:#83b4ff;letter-spacing:-.1em}
+    .contact{padding:52px;border:1px solid #7daeff35;border-radius:26px;background:radial-gradient(circle at 90% 0%,#1b3c6b 0,transparent 45%),linear-gradient(120deg,#121e30,#0c131f)}
+    .contact h2{max-width:650px}.contact p{color:var(--muted);max-width:550px;margin:18px 0 0}
+    footer{border-top:1px solid var(--line);padding:26px 0;color:#7f8da2;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0;gap:35px}.visual{min-height:300px}.services{grid-template-columns:1fr 1fr}.aboutgrid{grid-template-columns:1fr}.sectionhead{display:block}.sectionnote{margin-top:15px}}
+    @media(max-width:580px){.wrap{width:calc(100% - 32px)}.nav{height:70px}.navlinks{display:none}.navcta{font-size:12px}.hero{min-height:auto;padding:65px 0}.lead{font-size:16px}section{padding:65px 0}.services,.projects{grid-template-columns:1fr}.projectart{height:205px}.contact{padding:30px 23px}.foot{display:block}.foot span{display:block;margin-top:8px}.initial{font-size:115px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#">DENIS<i>.</i></a><nav class="navlinks"><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#about">Обо мне</a></nav><a class="navcta" href="#contact">Связаться ↗</a></div></header>
+<main>
+  <div class="wrap hero">
+    <div class="reveal"><div class="kicker"><span class="dot"></span> Независимый веб-разработчик</div><h1>Цифровые решения<br><span>для вашего бизнеса.</span></h1><p class="lead">Привет, я Денис. Создаю современные сайты с чистым дизайном, понятной структурой и адаптацией под смартфоны и компьютеры.</p><div class="btnrow"><a class="btn" href="#contact">Обсудить проект <span>↗</span></a><a class="btn ghost" href="#projects">Смотреть проекты</a></div></div>
+    <div class="visual reveal"><span class="float one">DESIGN · DEVELOPMENT</span><div class="initial">D.</div><span class="float two">Идея → Дизайн → Сайт</span></div>
+  </div>
+  <section id="services"><div class="wrap"><div class="sectionhead reveal"><div><div class="eyebrow">Что я делаю</div><h2>Сайты, которые<br>решают задачи.</h2></div><p class="sectionnote">Помогаю представить продукт или услугу в интернете — просто, современно и без визуального шума.</p></div><div class="services">
+    <article class="service reveal"><span class="num">01 / LANDING PAGE</span><h3>Лендинги</h3><p>Одностраничные сайты для презентации услуг, продуктов и специальных предложений.</p></article>
+    <article class="service reveal"><span class="num">02 / BUSINESS</span><h3>Сайты для бизнеса</h3><p>Сайт-визитка с информацией о компании, услугах, преимуществах и контактами.</p></article>
+    <article class="service reveal"><span class="num">03 / RESPONSIVE</span><h3>Адаптация</h3><p>Продуманное отображение сайта на компьютерах, планшетах и смартфонах.</p></article>
+  </div></div></section>
+  <section id="projects"><div class="wrap"><div class="sectionhead reveal"><div><div class="eyebrow">Избранные работы</div><h2>Концепты проектов.</h2></div><p class="sectionnote">Два учебных направления, показывающих возможный стиль и подход к разным типам бизнеса.</p></div><div class="projects">
+    <article class="project reveal"><div class="projectart coffee"><div class="mockwindow"><div class="mocktop"></div><div class="mocktitle">Coffee.<br>Slow down.</div><div class="mockline"></div><div class="mockbutton"></div></div></div><div class="projectinfo"><div class="projectmeta"><span>Концепт · HoReCa</span><span>01</span></div><h3>Urban Coffee</h3><p>Визуальная концепция сайта городской кофейни с акцентом на атмосферу и меню.</p></div></article>
+    <article class="project reveal"><div class="projectart barber"><div class="mockwindow"><div class="mocktop"></div><div class="mocktitle">NORTH<br>BARBER CLUB</div><div class="mockline"></div><div class="mockbutton"></div></div></div><div class="projectinfo"><div class="projectmeta"><span>Концепт · Услуги</span><span>02</span></div><h3>North Barber</h3><p>Строгая современная подача услуг барбершопа с акцентом на стиль и запись.</p></div></article>
+  </div><p class="disclaimer">* Это демонстрационные концепты, а не завершённые коммерческие проекты или сайты реальных клиентов.</p></div></section>
+  <section id="about"><div class="wrap"><div class="sectionhead reveal"><div><div class="eyebrow">Немного обо мне</div><h2>Внимание к деталям.<br>Интерес к технологиям.</h2></div></div><div class="aboutgrid"><div class="aboutbox reveal"><div class="aboutmark">D.</div><p>Денис<br>Веб-разработка и дизайн</p></div><div class="aboutbox reveal"><p>Я развиваюсь в создании сайтов и работаю над тем, чтобы каждый проект был понятным, аккуратным и удобным для посетителя. Люблю минималистичный дизайн, выразительную типографику и продуманные детали. Открыт к небольшим проектам и сотрудничеству.</p></div></div></div></section>
+  <section id="contact"><div class="wrap"><div class="contact reveal"><div class="eyebrow">Есть проект?</div><h2>Давайте создадим<br>что-то сильное.</h2><p>Расскажите о своей задаче — обсудим идею, формат и следующие шаги.</p><div class="btnrow"><a class="btn" href="https://t.me/orqvero" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a><a class="btn ghost" href="mailto:dbelozerov550@gmail.com">Отправить Email</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><strong>DENIS<span style="color:#77a9ff">.</span></strong><span>© <span id="year"></span> Денис · Портфолио</span></div></footer>
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.12});items.forEach(item=>observer.observe(item));}else{items.forEach(item=>item.classList.add('visible'))}
+</script>
+</body></html>
